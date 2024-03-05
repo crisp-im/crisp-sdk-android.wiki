@@ -1,10 +1,16 @@
 ![Crisp](./.github/logo_blue.png)
 
-Chat with app users, integrate your favorite tools, and deliver a great customer experience.
+Crisp is a multichannel customer support software that centralizes more than 10 different channels into one place. 
+
+Among those, chat support is a prominent channel companies choose to offer real-time customer support. 
+
+With Crisp native mobile chat SDK for Android, companies can add a seamless support chat experience to their native mobile app.
+
+The chat widget also comes with help articles, AI chatbot builder and many other features built to help companies improve their customer support experience.
 
 # Crisp Android SDK
 
-<img src="./.github/crisp_screenshot.png" width="375" alt="Crisp screenshot">
+<img src="./.github/crisp_screenshot.png" width="1125" alt="Crisp screenshot">
 
 [![Maven Central](https://img.shields.io/maven-central/v/im.crisp/crisp-sdk)](https://central.sonatype.com/artifact/im.crisp/crisp-sdk)
 [![Twitter](https://img.shields.io/badge/twitter-@crisp_im-blue.svg?style=flat)](http://twitter.com/crisp_im)
