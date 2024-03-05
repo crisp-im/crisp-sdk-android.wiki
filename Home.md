@@ -19,7 +19,7 @@ The chat widget also comes with help articles, AI chatbot builder and many other
 
 👉 Please go to the Crisp Developer Hub to [access the documentation on the Android SDK](https://docs.crisp.chat/guides/chatbox-sdks/android-sdk/) or view our documentation [here](https://github.com/crisp-im/crisp-sdk-android/wiki).
 
-### Summary: 
+### Summary
 - [Installation](https://github.com/crisp-im/crisp-sdk-android/wiki/1.-Installation),
 - [Available APIs](https://github.com/crisp-im/crisp-sdk-android/wiki/2.-Available-APIs).
 
