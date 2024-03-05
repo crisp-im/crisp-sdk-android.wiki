@@ -8,7 +8,7 @@ With Crisp native mobile chat SDK for Android, companies can add a seamless supp
 
 The chat widget also comes with help articles, AI chatbot builder and many other features built to help companies improve their customer support experience.
 
-# Crisp Android SDK
+# Crisp Chat SDK for Android
 
 <img src="./.github/crisp_screenshot.png" width="1125" alt="Crisp screenshot">
 
@@ -18,6 +18,10 @@ The chat widget also comes with help articles, AI chatbot builder and many other
 ## Documentation
 
 👉 Please go to the Crisp Developer Hub to [access the documentation on the Android SDK](https://docs.crisp.chat/guides/chatbox-sdks/android-sdk/) or view our documentation [here](https://github.com/crisp-im/crisp-sdk-android/wiki).
+
+### Summary: 
+- [Installation](https://github.com/crisp-im/crisp-sdk-android/wiki/1.-Installation),
+- [Available APIs](https://github.com/crisp-im/crisp-sdk-android/wiki/2.-Available-APIs).
 
 ## Credits
 
