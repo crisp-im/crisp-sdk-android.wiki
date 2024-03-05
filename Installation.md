@@ -1,10 +1,8 @@
-# Installation
-
 ## 1. Get your Website ID
 
 Go to your [Crisp Dashboard](https://app.crisp.chat/), and copy your Website ID:
 
-<img src="./docs/img/copy-website-id.png" width="375" alt="Copy your Website ID">
+<img src="./.github/copy-website-id.png" alt="Copy your Website ID">
 
 ## 2. Add Crisp dependency
 
