@@ -19,7 +19,8 @@ The chat widget also comes with help articles, AI chatbot builder and many other
 
 ### Summary
 - [Installation](https://github.com/crisp-im/crisp-sdk-android/wiki/1.-Installation),
-- [Available APIs](https://github.com/crisp-im/crisp-sdk-android/wiki/2.-Available-APIs).
+- [Available APIs](https://github.com/crisp-im/crisp-sdk-android/wiki/2.-Available-APIs),
+- [Notifications](https://github.com/crisp-im/crisp-sdk-android/wiki/3.-Notifications).
 
 ## Credits
 
